@@ -39,7 +39,7 @@
     "preact": "^10.29.8",
     "three": "0.170.0",
     "uiohook-napi": "^1.5.5",
-    "ws": "^8.22.0",
+    "ws": "^8.23.0",
     "zod": "^4.6.5"
   },
   "devDependencies": {
